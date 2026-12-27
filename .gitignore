@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+build*/
+.local/
+data/
+runs/
+*.bin
+*.bz2
+*.zip
+.ruff_cache/

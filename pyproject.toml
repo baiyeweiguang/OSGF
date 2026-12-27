@@ -1,0 +1,14 @@
+[tool.ruff]
+line-length = 104
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+# Set the thread policy before importing NumPy, BLAS and OpenCV.
+[tool.ruff.lint.per-file-ignores]
+"bench/run.py" = ["E402"]
+"bench/trajectory.py" = ["E402"]
+"frontend/euroc.py" = ["E402"]
+"frontend/sfm.py" = ["E402"]
+"tests/test_vision.py" = ["E402"]
